@@ -22,10 +22,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <title>Admin Login | SakayBangka</title>
     <meta name="robots" content="noindex, nofollow">
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <main class="login-box">
+    <a class="brand" href="../index.php">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>Sakay<span class="brand-accent">Bangka</span></span>
+    </a>
     <h1>Admin Login</h1>
     <?php if ($error): ?><p class="error"><?= htmlspecialchars($error) ?></p><?php endif; ?>
     <form method="post">

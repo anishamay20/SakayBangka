@@ -1,5 +1,5 @@
 <?php
-require '_auth.php';
+require __DIR__ . '/_auth.php';
 $db = getFirestore();
 $collection = $db->collection('schedules');
 $message = '';
@@ -51,14 +51,15 @@ $statuses  = ['On Time', 'Delayed', 'Cancelled', 'Boarding'];
     <meta charset="UTF-8">
     <title>Manage Schedules | SakayBangka Admin</title>
     <meta name="robots" content="noindex, nofollow">
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <header class="admin-header">
     <a href="dashboard.php">← Dashboard</a>
     <h1>Boat Schedules</h1>
+    <a class="admin-logout" href="logout.php">Log out</a>
 </header>
-<main>
+<main class="page-content">
 <?php if ($message): ?><p class="success"><?= htmlspecialchars($message) ?></p><?php endif; ?>
 
 <form method="post" class="admin-form">

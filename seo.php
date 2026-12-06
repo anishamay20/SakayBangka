@@ -15,19 +15,19 @@ function getSeo(string $page): array {
         ],
         'routes' => [
             'title' => 'Boat Routes & Destinations | SakayBangka',
-            'desc'  => 'Browse available boat routes, departure points, and island destinations to plan your journey.',
+            'desc'  => 'Explore island crossings, route details, and estimated boat travel times.',
             'h1'    => 'Routes and Destinations',
             'kw'    => 'boat routes and destinations',
         ],
         'ports' => [
             'title' => 'Port Locations & Terminal Addresses | SakayBangka',
-            'desc'  => 'Find passenger port addresses, terminal locations, and boarding areas with map guidance.',
+            'desc'  => 'Find passenger port addresses and map guidance for your next trip.',
             'h1'    => 'Port Locations',
             'kw'    => 'port locations',
         ],
         'announcements' => [
             'title' => 'Travel Advisories & Schedule Changes | SakayBangka',
-            'desc'  => 'Get important updates on trip cancellations, delays, schedule changes, and travel advisories.',
+            'desc'  => 'Read current boat delays, cancellations, and travel advisories.',
             'h1'    => 'Announcements',
             'kw'    => 'boat travel advisories',
         ],
